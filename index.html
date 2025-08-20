@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Web Agency</title>
+</head>
+
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Navbar -->
+    <nav class="shadow-md fixed top-0 left-0 w-full bg-white z-50">
+        <ul class="flex justify-center py-4">
+            <li>
+                <a href="#" class="mx-6 pb-2 text-[#1BC8D3] border-b-2 border-[#1BC8D3] font-semibold">Home</a>
+            </li>
+            <li>
+                <a href="#skills"
+                    class="mx-6 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3] transition">Skills</a>
+            </li>
+            <li>
+                <a href="#services"
+                    class="mx-6 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3] transition">Services</a>
+            </li>
+            <li>
+                <a href="#work"
+                    class="mx-6 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3] transition">Work</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero flex flex-col lg:flex-row justify-between items-center mt-40 px-10 max-w-7xl mx-auto gap-10">
+        <div class="flex-1">
+            <img src="images/hero.jpg" alt="Hero Image" class="rounded-xl shadow-lg w-full">
+        </div>
+
+        <div class="flex-1">
+            <h1 class="text-5xl font-bold mb-8">We Build <span class="text-[#1BC8D3]">Digital Experiences</span></h1>
+            <p class="max-w-md mb-8 text-gray-700">
+                We are a creative web agency helping brands and businesses grow online. From stunning websites to smart
+                marketing strategies, we deliver solutions that engage users and drive results.
+            </p>
+            <div class="flex flex-wrap gap-5">
+                <button class="bg-[#1BC8D3] text-white px-8 py-3 rounded-lg shadow hover:bg-[#17a8b2] transition">Our
+                    Services</button>
+                <button class="border-b-2 border-black font-semibold px-6 py-3 hover:text-[#1BC8D3] transition">Learn
+                    More</button>
+            </div>
+
+            <!-- Info Cards -->
+            <div class="flex flex-wrap justify-start mt-10 gap-6">
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-[#1BC8D3] text-white rounded-xl shadow-md w-64">
+                    <h2 class="text-lg font-bold">5-Star Experience</h2>
+                    <p class="mt-3">We focus on creating user-friendly and elegant designs that leave lasting
+                        impressions on your
+                        customers.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-[#1BC8D3] bg-opacity-20 rounded-xl shadow-md w-64">
+                    <h2 class="text-lg">Tailored <span class="font-bold">Solutions</span></h2>
+                    <p class="mt-3">Every business is unique, and so are our strategies. We design websites and
+                        campaigns that fit
+                        your goals perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills"
+        class="mt-32 px-10 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-10">
+        <div>
+            <h1 class="text-5xl font-bold mb-8">Our <br><span class="text-[#1BC8D3]">Skills</span></h1>
+            <p class="max-w-md mb-8 text-gray-700">
+                Our team is skilled in web design, development, SEO, and marketing. We combine creativity with
+                technology to
+                build solutions that help brands grow, improve user engagement, and increase revenue.
+            </p>
+            <button class="bg-[#1BC8D3] text-white px-8 py-3 rounded-lg shadow hover:bg-[#17a8b2] transition">Explore
+                Services</button>
+        </div>
+        <div>
+            <img src="images/section-two.jpg" alt="Skills Image" class="rounded-xl shadow-lg w-[500px]">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="mt-40 px-10 max-w-7xl mx-auto">
+        <h1 class="mb-10 text-4xl font-bold text-center">Our Services</h1>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-[#1BC8D3] p-8 rounded-xl shadow-md text-white">
+                <h2 class="font-bold mb-4">Web Development</h2>
+                <p>We build fast, responsive, and scalable websites using modern technologies that deliver an amazing
+                    user
+                    experience.</p>
+            </div>
+            <div class="bg-[#1BC8D3] p-8 rounded-xl shadow-md text-white">
+                <h2 class="font-bold mb-4">Web Design</h2>
+                <p>Our design team creates visually appealing, user-friendly, and conversion-focused interfaces that
+                    stand out.
+                </p>
+            </div>
+            <div class="bg-[#292A2B] p-8 rounded-xl shadow-md text-white">
+                <h2 class="font-bold mb-4">Analytics</h2>
+                <p>We track, analyze, and optimize your digital presence so you can make data-driven decisions with
+                    confidence.
+                </p>
+            </div>
+            <div class="bg-[#292A2B] p-8 rounded-xl shadow-md text-white">
+                <h2 class="font-bold mb-4">SEO & SMM</h2>
+                <p>Boost your visibility with SEO strategies and engage your audience with impactful social media
+                    campaigns.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="mt-32 px-10 max-w-7xl mx-auto">
+        <h1 class="text-5xl font-bold mb-10 text-center">Recent Projects</h1>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+            <!-- Project Card -->
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/alex-knight-j4uuKnN43_M-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">E-commerce Website</div>
+            </div>
+
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/davide-baraldi-Nzmyp6LsgNM-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">Corporate Branding</div>
+            </div>
+
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/carlos-muza-hpjSkU2UYSU-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">Marketing Dashboard</div>
+            </div>
+
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/igor-miske-JVSgcV8_vb4-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">Portfolio Website</div>
+            </div>
+
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/kevin-bhagat-zNRITe8NPqY-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">SaaS Platform</div>
+            </div>
+
+            <div class="rounded-xl shadow-lg overflow-hidden bg-white">
+                <img src="images/nathan-da-silva-k-rKfqSm4L4-unsplash.jpg" alt="" class="w-full h-48 object-cover">
+                <div class="bg-[#1BC8D3] p-3 text-white text-center font-semibold">Mobile App UI</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#292A2B] mt-20 py-10">
+        <div class="flex justify-around items-start flex-wrap gap-10 max-w-6xl mx-auto">
+            <div>
+                <h2 class="font-bold mb-5 text-white">Quick Links</h2>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">About Us</p>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">Our Services</p>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">Projects</p>
+            </div>
+            <div>
+                <h2 class="font-bold mb-5 text-white">Resources</h2>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">Blog</p>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">Case Studies</p>
+                <p class="text-gray-300 hover:text-[#1BC8D3] cursor-pointer">FAQs</p>
+            </div>
+            <div>
+                <h2 class="font-bold mb-5 text-white">Contact</h2>
+                <p class="text-gray-300">info@webagency.com</p>
+                <p class="text-gray-300">+1 234 567 890</p>
+                <p class="text-gray-300">New York, USA</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
